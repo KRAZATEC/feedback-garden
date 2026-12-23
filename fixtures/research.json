@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "seed": 42,
+  "users": 300,
+  "creators": 30,
+  "topics": 8,
+  "ticks": 300,
+  "lifetime": 10,
+  "capacity": 1500,
+  "weights": [
+    1.0,
+    0.8,
+    0.6,
+    0.4,
+    0.2
+  ],
+  "policy": "diversity",
+  "behavior": "reinforcement",
+  "adaptive": true,
+  "skew": false,
+  "rho": 0.08,
+  "eta": 0.02,
+  "inertia": 0.75,
+  "epsilon": 0.2,
+  "penalty": 0.35,
+  "bonus": 0.5,
+  "arrival": 0.9,
+  "theta": 4.0,
+  "outside": 2.0,
+  "concentration": 10.0,
+  "shock": 0
+}

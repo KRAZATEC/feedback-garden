@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Feedback Garden • Experiment explorer</title>
+<style>
+*{box-sizing:border-box}body{color-scheme:dark;background:#0c1417;color:#effaf6;font:16px/1.5 system-ui;margin:auto;padding:5vw;max-width:1080px}h1{font-size:clamp(26px,5vw,52px);letter-spacing:-.04em;margin:8px 0}p,label{color:#b1c5ca}strong{color:#76e5bc}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:14px;margin:32px 0}select,button{display:block;font:inherit;width:100%;background:#1b292e;color:white;border:1px solid #395159;border-radius:8px;padding:10px;margin-top:6px;cursor:pointer}button{width:auto;color:#76e5bc}section{padding:4%;background:#121e22;border:1px solid #2a3f46;border-radius:15px}h2{margin:0;font-size:20px}.row{display:grid;grid-template-columns:clamp(88px,18vw,155px) 1fr 60px;gap:10px;align-items:center;margin:22px 0;font-variant-numeric:tabular-nums}.bar{background:#27393f;border-radius:4px}.bar div{height:14px;border-radius:4px;background:#63d9b1}.oracle div{background:#ffbc70}small{color:#bad2d6}output{text-align:right}
+</style>
+<strong>Feedback Garden　 /　 v0.2.0</strong>
+<h1>Compare ranking policies</h1>
+<p>720 recorded simulations · 40 consumers · 8 initial creators · 30 ticks per run</p>
+<form id="filters">
+<label>Creator economy<select id="scenario"><option value="economy">Credits on</option><option value="fixed">Credits off</option></select></label>
+<label>Preferences<select id="behavior"><option value="reinforcement">Reinforcement</option><option value="fixed">Fixed</option><option value="satiation">Satiation</option></select></label>
+<label>Publishing<select id="supply"><option value="adaptive">Adaptive</option><option value="fixed">Fixed strategy</option></select></label>
+<label>Population<select id="seed"><option value="">All 10 seeds</option></select></label>
+<label>Measure<select id="metric"></select></label>
+</form>
+<section aria-live="polite"><h2 id="heading"></h2><p id="scope"></p><div id="plot"></div><small>Amber indicates the privileged oracle. It can access hidden utility. HHI rises as creator exposure becomes more concentrated.</small></section>
+<p>Each bar averages the selected populations equally. Mean retention averages all 30 closing ticks. Final retention uses tick 30. Both track original creators. The measurements describe these synthetic rules.</p>
+<button id="reset">Reset filters</button>
+<script>
+const data = /*DATA*/;
+const el = id => document.getElementById(id);
+for(const [key,label] of Object.entries(data.metrics)) el('metric').add(new Option(label,key));
+for(const seed of new Set(data.rows.map(r=>r.seed))) el('seed').add(new Option('Seed '+seed,seed));
+function render(){
+  const key=el('metric').value;
+  const rows=data.rows.filter(r=>['scenario','behavior','supply','seed'].every(k=>!el(k).value||String(r[k])===el(k).value));
+  const max=key==='diversity'?4:1;
+  el('heading').textContent=data.metrics[key];
+  el('scope').textContent=rows.length+' matched runs · scale 0 to '+max;
+  el('plot').replaceChildren();
+  for(const policy of new Set(rows.map(r=>r.policy))){
+    const group=rows.filter(r=>r.policy===policy);
+    const average=group.reduce((sum,r)=>sum+r[key],0)/group.length;
+    const row=document.createElement('div');
+    row.className='row';
+    row.innerHTML='<span></span><div class="bar"><div></div></div><output></output>';
+    row.firstChild.textContent=policy[0].toUpperCase()+policy.slice(1);
+    row.querySelector('.bar div').style.width=100*average/max+'%';
+    if(policy==='oracle') row.querySelector('.bar').classList.add('oracle');
+    row.lastChild.textContent=average.toFixed(3);
+    el('plot').append(row);
+  }
+}
+el('filters').onchange=render;
+el('reset').onclick=()=>{el('filters').reset();render()};
+render();
+</script>
+</html>

@@ -1,0 +1,192 @@
+{
+  "id": "188a1b9851f8",
+  "kind": "simulation",
+  "config": {
+    "adaptive": true,
+    "adjust_effort": true,
+    "arrival": 0.9,
+    "behavior": "reinforcement",
+    "bonus": 0.5,
+    "capacity": 1500,
+    "capital": 40,
+    "concentration": 10.0,
+    "creator_cap": 0,
+    "creators": 8,
+    "economy": true,
+    "effort": 50,
+    "effort_cost": 4,
+    "entry_interval": 15,
+    "epsilon": 0.2,
+    "eta": 0.02,
+    "fixed_cost": 2,
+    "grace": 3,
+    "inertia": 0.75,
+    "lifetime": 10,
+    "outside": 2.0,
+    "payout": 2,
+    "penalty": 0.35,
+    "policy": "diversity",
+    "publish_cost": 2,
+    "rho": 0.08,
+    "seed": 42,
+    "shock": 0,
+    "skew": false,
+    "theta": 4.0,
+    "ticks": 60,
+    "topics": 4,
+    "users": 40,
+    "version": 1,
+    "weights": [
+      1.0,
+      0.7,
+      0.4
+    ]
+  },
+  "hash": "fec714f737ce872aca1e7a9e731a691884fbf9b1e46b2907f47774233e5eac2e",
+  "parent": null,
+  "start": 0,
+  "tick": 60,
+  "status": "succeeded",
+  "error": null,
+  "runtime": {
+    "benchmark": "54d58137cfadfdca63fe67ff35efa60f3c3ff6ae1ddf4a53eeee024ba264e111",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "engine": "72ed4355cd483775d671edd4d0f0225f22bb80840f0394687127729f8e2c7c4c",
+    "metricsVersion": 2,
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.12",
+    "ram": 8259358720,
+    "rng": "PCG64(seed,tick,sha256 stream low 64 LE), fixed entity rows",
+    "window": "tick"
+  },
+  "created": 1798030617.3181064,
+  "last": {
+    "activeCreators": 8,
+    "basePerUser": 0.5328227858942876,
+    "baseUtility": 0.5920253176603195,
+    "candidates": 53,
+    "capFallbacks": 0,
+    "cohorts": [
+      {
+        "drift": 0.2717307805243625,
+        "exposure": [
+          11.6,
+          3.4,
+          1.5,
+          2.4
+        ],
+        "sessions": 9,
+        "size": 10,
+        "utility": 0.7054798168303896
+      },
+      {
+        "drift": 0.2105141538867333,
+        "exposure": [
+          2.8,
+          16.0,
+          0.4,
+          1.7999999999999998
+        ],
+        "sessions": 10,
+        "size": 10,
+        "utility": 0.6655264652299321
+      },
+      {
+        "drift": 0.1892572305526374,
+        "exposure": [
+          1.1,
+          0.7,
+          16.4,
+          0.7
+        ],
+        "sessions": 9,
+        "size": 10,
+        "utility": 0.7560024384765076
+      },
+      {
+        "drift": 0.19435730818307106,
+        "exposure": [
+          0.7,
+          0.0,
+          0.7,
+          15.399999999999999
+        ],
+        "sessions": 8,
+        "size": 10,
+        "utility": 0.6041960289896905
+      }
+    ],
+    "consumed": 33,
+    "consumedTopics": 3.9338946768706355,
+    "coverage": 0.22641509433962265,
+    "creatorExposure": [
+      14.100000000000001,
+      20.299999999999994,
+      3.3,
+      27.399999999999995,
+      10.5,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "creatorIds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      477,
+      478,
+      479
+    ],
+    "credits": 1591,
+    "ctr": 0.9166666666666666,
+    "demand": [
+      8.0,
+      10.0,
+      9.0,
+      6.0
+    ],
+    "divergence": 0.39870735489867637,
+    "diversity": 3.9902411409800895,
+    "drift": 0.21646486828670106,
+    "earned": 3646,
+    "empty": 0,
+    "entries": 6,
+    "examined": 84,
+    "examinedTopics": 3.986814941790756,
+    "exits": 6,
+    "gini": 0.5667989417989417,
+    "hhi": 0.25944122504969064,
+    "inactive": 4,
+    "injected": 560,
+    "perClick": 0.7467325206660278,
+    "perUser": 0.6160543295494729,
+    "retention": 0.625,
+    "served": 108,
+    "sessions": 36,
+    "specialization": 0.7483516590280052,
+    "spent": 2615,
+    "supply": [
+      9,
+      11,
+      13,
+      20
+    ],
+    "survival": 1.0,
+    "tick": 60,
+    "tickCost": 51,
+    "tickIncome": 66,
+    "topicExposure": [
+      16.2,
+      20.099999999999994,
+      18.999999999999996,
+      20.299999999999994
+    ],
+    "topicHHI": 0.25187214803616914,
+    "unpaid": 96,
+    "utility": 0.6845048106105255,
+    "weighted": 75.6
+  }
+}

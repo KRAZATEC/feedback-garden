@@ -1,0 +1,159 @@
+{
+  "id": "fe603e5f3af1",
+  "kind": "simulation",
+  "config": {
+    "adaptive": true,
+    "arrival": 0.9,
+    "behavior": "reinforcement",
+    "bonus": 0.5,
+    "capacity": 1500,
+    "concentration": 10.0,
+    "creators": 8,
+    "epsilon": 0.2,
+    "eta": 0.02,
+    "inertia": 0.75,
+    "lifetime": 10,
+    "outside": 2.0,
+    "penalty": 0.35,
+    "policy": "diversity",
+    "rho": 0.08,
+    "seed": 42,
+    "shock": 0,
+    "skew": false,
+    "theta": 4.0,
+    "ticks": 30,
+    "topics": 4,
+    "users": 40,
+    "version": 1,
+    "weights": [
+      1.0,
+      0.7,
+      0.4
+    ]
+  },
+  "hash": "1d03fe53b738ad76669e7fcdf7fe2ae7e6273a410c2fa3c8cef2b658bee61178",
+  "parent": null,
+  "start": 0,
+  "tick": 30,
+  "status": "succeeded",
+  "error": null,
+  "runtime": {
+    "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "engine": "8ffc11d64c0a58f8d9ae04375f71f83369717b0d29ca438a90bcdadd34f334ee",
+    "metricsVersion": 1,
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.12",
+    "ram": 8259358720,
+    "rng": "PCG64(seed,tick,sha256 stream low 64 LE), fixed entity rows",
+    "window": "tick"
+  },
+  "created": 1798028920.587304,
+  "last": {
+    "basePerUser": 0.4718788160187641,
+    "baseUtility": 0.5392900754500161,
+    "candidates": 80,
+    "cohorts": [
+      {
+        "drift": 0.19188542356066324,
+        "exposure": [
+          9.600000000000001,
+          4.9,
+          1.2000000000000002,
+          1.1
+        ],
+        "sessions": 8,
+        "size": 10,
+        "utility": 0.4014764888639151
+      },
+      {
+        "drift": 0.2108820874521316,
+        "exposure": [
+          1.1,
+          13.600000000000001,
+          1.4,
+          2.8
+        ],
+        "sessions": 9,
+        "size": 10,
+        "utility": 0.8068624911775407
+      },
+      {
+        "drift": 0.16140743912986708,
+        "exposure": [
+          1.0,
+          1.1,
+          15.0,
+          1.7999999999999998
+        ],
+        "sessions": 9,
+        "size": 10,
+        "utility": 0.5761154587632233
+      },
+      {
+        "drift": 0.1613190774242572,
+        "exposure": [
+          0.8,
+          2.4,
+          0.7,
+          15.0
+        ],
+        "sessions": 9,
+        "size": 10,
+        "utility": 0.6001423420895212
+      }
+    ],
+    "consumed": 30,
+    "consumedTopics": 3.775626846337847,
+    "coverage": 0.15,
+    "creatorExposure": [
+      17.099999999999998,
+      3.6999999999999997,
+      12.0,
+      9.000000000000002,
+      10.999999999999998,
+      3.1999999999999997,
+      1.5,
+      16.0
+    ],
+    "ctr": 0.8571428571428571,
+    "demand": [
+      4.0,
+      11.0,
+      8.0,
+      7.0
+    ],
+    "divergence": 0.3030478827910075,
+    "diversity": 3.904517390454931,
+    "drift": 0.18137350689172976,
+    "empty": 0,
+    "examined": 75,
+    "examinedTopics": 3.8318874259650526,
+    "gini": 0.34030612244897956,
+    "hhi": 0.17040862603544818,
+    "inactive": 5,
+    "perClick": 0.7019964846394628,
+    "perUser": 0.5264973634795972,
+    "retention": 1.0,
+    "served": 105,
+    "sessions": 35,
+    "specialization": 1.0895235420042244,
+    "supply": [
+      25,
+      19,
+      18,
+      18
+    ],
+    "survival": 1.0,
+    "tick": 30,
+    "topicExposure": [
+      12.499999999999998,
+      21.999999999999993,
+      18.299999999999997,
+      20.699999999999992
+    ],
+    "topicHHI": 0.25982322180572903,
+    "utility": 0.6017112725481111,
+    "weighted": 73.5
+  }
+}

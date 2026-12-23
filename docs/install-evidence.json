@@ -1,0 +1,91 @@
+{
+  "python": "3.12.12",
+  "assets": [
+    "\"/assets/index-D6kG48sV.js\"",
+    "\"/assets/index-DHy373kj.css\""
+  ],
+  "health": true,
+  "wheel": "feedback_garden-0.2.0-py3-none-any.whl",
+  "license": "Apache-2.0",
+  "licenseFiles": [
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "sha256": "db5308049a3657328e47f12d72bda794575171d9bc4d789151a458d28a73279e",
+  "demoTick": 30,
+  "versions": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0"
+    },
+    {
+      "name": "click",
+      "version": "8.5.1"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.168.4"
+    },
+    {
+      "name": "feedback-garden",
+      "version": "0.2.0"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0"
+    },
+    {
+      "name": "idna",
+      "version": "3.22"
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5"
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.46.2"
+    },
+    {
+      "name": "psutil",
+      "version": "7.2.2"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4"
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.5"
+    },
+    {
+      "name": "scipy",
+      "version": "1.18.1"
+    },
+    {
+      "name": "starlette",
+      "version": "1.11.2"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.58.0"
+    }
+  ]
+}
